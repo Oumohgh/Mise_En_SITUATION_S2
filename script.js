@@ -54,7 +54,7 @@ userTableBody.innerHTML = ""
 
 }
 
-affiche();
+afficheuser();
 
 function Supprimeruser(){
     
